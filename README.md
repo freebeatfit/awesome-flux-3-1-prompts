@@ -64,7 +64,7 @@ A small collection of image prompts with real previews for product photography, 
 
 > Change the green bottle to cobalt blue. Keep the bottle shape, droplets, slate, framing and lighting consistent.
 
-[Try it on freebeat →](https://freebeat.ai/flux-3-1-ai-image-generator?prompt_id=recolor) · [Open the current tool](https://freebeat.ai/ai-image-edit?model=flux-3-image)
+[Try it on freebeat →](https://freebeat.ai/flux-3-1-ai-image-generator?prompt_id=recolor) · [Open the current tool](https://freebeat.ai/image-edit?model=flux-3-image)
 
 Upload the [original reference](previews/perfume.webp) to reproduce this edit.
 

@@ -30,7 +30,7 @@ def publish_catalog():
         seen.add(ident)
         (PROMPT_DIR / f'{ident}.txt').write_text(prompt + '\n')
         tool = ('https://freebeat.ai/ai-image-generator?model=flux-3-image'
-                if mode == 'text-to-image' else 'https://freebeat.ai/ai-image-edit?model=flux-3-image')
+                if mode == 'text-to-image' else 'https://freebeat.ai/image-edit?model=flux-3-image')
         link = f'{LANDING}?prompt_id={ident}'
         lines = [
             f"### {entry['title']}",
