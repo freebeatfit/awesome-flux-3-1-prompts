@@ -1,0 +1,58 @@
+[
+  {
+    "id": "perfume",
+    "title": "Product photography",
+    "aspectRatio": "1:1",
+    "prompt": "Forest-green perfume bottle on rough black slate, soft light from the left, bright lines along the glass, tiny drops, luxury still life.",
+    "mode": "text-to-image",
+    "creator": "freebeat",
+    "postUrl": "https://github.com/freebeatfit/awesome-flux-3-1-prompts/blob/main/data/prompts/perfume.txt",
+    "poster": "previews/perfume.webp",
+    "excerpt": "Forest-green perfume bottle on rough black slate, soft light from the left, bright lines along the glass, tiny drops, luxury still life."
+  },
+  {
+    "id": "poster",
+    "title": "Concert poster",
+    "aspectRatio": "4:5",
+    "prompt": "Indigo concert poster for a midnight jazz set. Bold cream text “BLUE HOUR” across the top, one orange saxophone silhouette, subtle screenprint grain.",
+    "mode": "text-to-image",
+    "creator": "freebeat",
+    "postUrl": "https://github.com/freebeatfit/awesome-flux-3-1-prompts/blob/main/data/prompts/poster.txt",
+    "poster": "previews/poster.webp",
+    "excerpt": "Indigo concert poster for a midnight jazz set. Bold cream text “BLUE HOUR” across the top, one orange saxophone silhouette, subtle screenprint grain."
+  },
+  {
+    "id": "portrait",
+    "title": "Editorial portrait",
+    "aspectRatio": "4:5",
+    "prompt": "Editorial portrait of a young cellist in a velvet rust jacket. Eye-level close-up, warm window light, navy rehearsal room, natural skin texture.",
+    "mode": "text-to-image",
+    "creator": "freebeat",
+    "postUrl": "https://github.com/freebeatfit/awesome-flux-3-1-prompts/blob/main/data/prompts/portrait.txt",
+    "poster": "previews/portrait.webp",
+    "excerpt": "Editorial portrait of a young cellist in a velvet rust jacket. Eye-level close-up, warm window light, navy rehearsal room, natural skin texture."
+  },
+  {
+    "id": "landscape",
+    "title": "Coastal landscape",
+    "aspectRatio": "16:9",
+    "prompt": "Wide photograph of a black-sand beach at blue hour. One set of footprints leads toward white surf, a thin seam of coral light on the horizon.",
+    "mode": "text-to-image",
+    "creator": "freebeat",
+    "postUrl": "https://github.com/freebeatfit/awesome-flux-3-1-prompts/blob/main/data/prompts/landscape.txt",
+    "poster": "previews/landscape.webp",
+    "excerpt": "Wide photograph of a black-sand beach at blue hour. One set of footprints leads toward white surf, a thin seam of coral light on the horizon."
+  },
+  {
+    "id": "recolor",
+    "title": "Product recolor",
+    "aspectRatio": "1:1",
+    "prompt": "Change the green bottle to cobalt blue. Keep the bottle shape, droplets, slate, framing and lighting consistent.",
+    "mode": "image-edit",
+    "creator": "freebeat",
+    "postUrl": "https://github.com/freebeatfit/awesome-flux-3-1-prompts/blob/main/data/prompts/recolor.txt",
+    "poster": "previews/recolor.webp",
+    "excerpt": "Change the green bottle to cobalt blue. Keep the bottle shape, droplets, slate, framing and lighting consistent.",
+    "reference": "previews/perfume.webp"
+  }
+]
